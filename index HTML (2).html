@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Umar Digital Agency — creative designs, promotional videos and social media support for small businesses.">
+  <title>Umar Digital Agency | Grow Your Business Online</title>
+  <style>
+    :root{--navy:#101b35;--navy2:#172747;--gold:#e8b957;--ink:#172033;--muted:#667085;--paper:#f6f8fc;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #ffffff20}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}.brand{font-size:20px;font-weight:800;letter-spacing:.2px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:22px;align-items:center;font-size:14px;color:#e8edf7}nav a:hover{color:var(--gold)}
+    .btn{display:inline-block;padding:12px 19px;border-radius:9px;font-weight:700;background:var(--gold);color:#172033;border:0;cursor:pointer}
+    .btn.outline{background:transparent;border:1px solid #ffffff80;color:white}.btn.dark{background:var(--navy);color:white}
+    .hero{background:radial-gradient(circle at 85% 20%,#31476e 0,transparent 30%),linear-gradient(120deg,var(--navy),var(--navy2));color:white;padding:88px 0 94px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+    h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:14px 0 18px;letter-spacing:-1.5px}.hero p{color:#d4dced;max-width:590px;font-size:17px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:20px;padding:26px;box-shadow:0 20px 55px #0003}
+    .hero-card h3{margin:0 0 15px}.mini{display:flex;gap:13px;align-items:center;padding:13px 0;border-top:1px solid #ffffff20}.mini-icon{width:42px;height:42px;border-radius:12px;background:#e8b95720;color:var(--gold);display:grid;place-items:center;font-size:21px}
+    section{padding:72px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 36px}.section-head h2{font-size:34px;margin:0 0 8px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e7ebf2;border-radius:16px;padding:24px;box-shadow:0 8px 25px #18294a08}
+    .icon{width:48px;height:48px;border-radius:13px;background:#fff4dc;display:grid;place-items:center;font-size:23px;margin-bottom:15px}.card h3{margin:0 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:14px}
+    .portfolio{background:#edf1f8}.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.sample{min-height:220px;border-radius:16px;padding:22px;color:white;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;background:linear-gradient(140deg,#192b50,#405c87)}
+    .sample:nth-child(2){background:linear-gradient(140deg,#653c42,#c47a65)}.sample:nth-child(3){background:linear-gradient(140deg,#174d4a,#49a394)}
+    .sample small{letter-spacing:2px;text-transform:uppercase;color:#f6d58e;font-weight:700}.sample strong{font-size:25px;line-height:1.15;max-width:230px}.sample span{font-size:12px;color:#ffffffc9}
+    .price{font-size:26px;font-weight:800;color:var(--navy);margin:12px 0}.price small{font-size:12px;font-weight:500;color:var(--muted)}
+    .note{text-align:center;color:var(--muted);font-size:13px;margin-top:18px}
+    .contact{background:var(--navy);color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#cbd5e5}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}.contact-info{background:#ffffff10;border:1px solid #ffffff25;padding:25px;border-radius:16px}.contact-info p{color:#d3dced}
+    form{background:white;color:var(--ink);border-radius:16px;padding:25px}.field{margin-bottom:14px}label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}input,select,textarea{width:100%;padding:12px;border:1px solid #d7deea;border-radius:8px;font:inherit;font-size:14px}textarea{min-height:105px;resize:vertical}form .btn{width:100%}
+    footer{background:#0a1328;color:#b9c4d7;padding:23px 0;text-align:center;font-size:13px}
+    .disclaimer{font-size:12px;color:#d3dced;margin-top:15px}
+    @media(max-width:760px){.nav{flex-wrap:wrap}.nav nav{order:3;width:100%;justify-content:space-between;gap:10px;overflow:auto}.hero{padding:60px 0}.hero-grid,.contact-grid{grid-template-columns:1fr}.cards,.samples{grid-template-columns:1fr}.section-head h2{font-size:29px}section{padding:55px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">UMAR <span>DIGITAL</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Get a Quote</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Creative solutions for small businesses</div>
+        <h1>Make your business<br>stand out online.</h1>
+        <p>We create clean social media designs, promotional videos and digital content to help businesses present themselves professionally.</p>
+        <div class="actions"><a class="btn" href="#contact">Request a Service</a><a class="btn outline" href="#services">Explore Services</a></div>
+      </div>
+      <div class="hero-card">
+        <h3>What we can help with</h3>
+        <div class="mini"><div class="mini-icon">✦</div><div><b>Social Media Designs</b><br><small>Posts, stories and promotions</small></div></div>
+        <div class="mini"><div class="mini-icon">▶</div><div><b>Promotional Videos</b><br><small>Short videos for your business</small></div></div>
+        <div class="mini"><div class="mini-icon">◎</div><div><b>Online Presence</b><br><small>Content and page support</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><h2>Our Services</h2><p>Simple, useful creative services for shops, startups and small businesses.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">🎨</div><h3>Ad & Graphic Design</h3><p>Promotional posters, sale announcements, product posts and social media stories.</p></article>
+        <article class="card"><div class="icon">🎬</div><h3>Video Editing</h3><p>Short promotional clips and simple product videos for social platforms.</p></article>
+        <article class="card"><div class="icon">📱</div><h3>Social Media Content</h3><p>Post ideas, captions and a consistent look for your business page.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="portfolio" id="portfolio">
+    <div class="wrap">
+      <div class="section-head"><h2>Sample Portfolio</h2><p>Example concepts. Replace these with your own designs as you build your portfolio.</p></div>
+      <div class="samples">
+        <div class="sample"><small>Fashion • Promotion</small><strong>New Collection<br>Now Available</strong><span>Social media post concept</span></div>
+        <div class="sample"><small>Food • Special Offer</small><strong>A Little Treat<br>For Your Day</strong><span>Restaurant ad concept</span></div>
+        <div class="sample"><small>Technology • Launch</small><strong>Discover<br>Something New</strong><span>Product promotion concept</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="section-head"><h2>Starter Pricing</h2><p>Example introductory prices. Confirm the final price and work details with the customer before starting.</p></div>
+      <div class="cards">
+        <article class="card"><h3>Single Design</h3><div class="price">Rs. 300 <small>/ example</small></div><p>One social media promotional design with one basic revision.</p></article>
+        <article class="card"><h3>Post Pack</h3><div class="price">Rs. 1,000 <small>/ example</small></div><p>Five matching social media post designs for one business.</p></article>
+        <article class="card"><h3>Short Video</h3><div class="price">Rs. 800 <small>/ example</small></div><p>One simple short promotional video using customer-provided material.</p></article>
+      </div>
+      <p class="note">These are sample practice prices, not guaranteed market rates. Advertising spend is separate from the agency service fee.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head"><h2>Let's Talk About Your Project</h2><p>Tell us what your business needs. Send your project request directly to WhatsApp.</p></div>
+      <div class="contact-grid">
+        <div class="contact-info"><h3>Umar Digital Agency</h3><p>Creative design and digital support for growing businesses.</p><p><b>Working online</b><br>Serving customers remotely</p><p><b>Before ordering</b><br>Share your business name, service required and deadline.</p><div class="disclaimer">Demo website: add your approved business contact details before publishing.</div></div>
+        <form id="orderForm">
+          <div class="field"><label for="name">Your name</label><input id="name" required placeholder="Enter your name"></div>
+          <div class="field"><label for="business">Business / shop name</label><input id="business" placeholder="Enter business name"></div>
+          <div class="field"><label for="service">Service required</label><select id="service" required><option value="">Choose a service</option><option>Ad / Graphic Design</option><option>Video Editing</option><option>Social Media Content</option><option>Other / Not sure yet</option></select></div>
+          <div class="field"><label for="details">Project details</label><textarea id="details" placeholder="Describe what you need..."></textarea></div>
+          <button class="btn dark" type="submit">Prepare WhatsApp Message</button>
+          <p id="formNote" class="note" aria-live="polite">Your order request will open in WhatsApp. Review the message and press Send.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Umar Digital Agency. Demo website — update details before publishing.</div></footer>
+<script>
+  // Replace 92XXXXXXXXXX with your business WhatsApp number, digits only.
+  const WHATSAPP_NUMBER = "923132159866";
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("orderForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const name = document.getElementById("name").value.trim();
+    const business = document.getElementById("business").value.trim() || "Not provided";
+    const service = document.getElementById("service").value;
+    const details = document.getElementById("details").value.trim() || "No extra details";
+    const message = `Hello Umar Digital Agency!%0AName: ${encodeURIComponent(name)}%0ABusiness: ${encodeURIComponent(business)}%0AService: ${encodeURIComponent(service)}%0ADetails: ${encodeURIComponent(details)}`;
+    if (WHATSAPP_NUMBER.includes("X")) {
+      document.getElementById("formNote").textContent = "The form is working, but WhatsApp is not connected yet. Add your business WhatsApp number in the code to receive messages.";
+      return;
+    }
+    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, "_blank");
+  });
+</script>
+</body>
+</html>
